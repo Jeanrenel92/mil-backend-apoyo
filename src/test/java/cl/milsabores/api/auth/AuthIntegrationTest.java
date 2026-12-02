@@ -1,5 +1,6 @@
 package cl.milsabores.api.auth;
 
+import cl.milsabores.api.controller.AuthController;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.hamcrest.Matchers.containsString;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;

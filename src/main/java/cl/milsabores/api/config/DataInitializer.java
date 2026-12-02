@@ -1,12 +1,12 @@
 package cl.milsabores.api.config;
 
-import cl.milsabores.api.categoria.Categoria;
-import cl.milsabores.api.categoria.CategoriaRepository;
-import cl.milsabores.api.producto.Producto;
-import cl.milsabores.api.producto.ProductoRepository;
-import cl.milsabores.api.usuario.Rol;
-import cl.milsabores.api.usuario.Usuario;
-import cl.milsabores.api.usuario.UsuarioRepository;
+import cl.milsabores.api.model.Categoria;
+import cl.milsabores.api.model.Producto;
+import cl.milsabores.api.model.Rol;
+import cl.milsabores.api.model.Usuario;
+import cl.milsabores.api.repository.CategoriaRepository;
+import cl.milsabores.api.repository.ProductoRepository;
+import cl.milsabores.api.repository.UsuarioRepository;
 import java.time.LocalDate;
 import java.util.Locale;
 import org.slf4j.Logger;

@@ -1,5 +1,6 @@
 package cl.milsabores.api.usuario;
 
+import cl.milsabores.api.repository.UsuarioRepository;
 import static org.hamcrest.Matchers.hasSize;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.delete;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
